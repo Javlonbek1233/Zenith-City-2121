@@ -1,0 +1,8 @@
+{
+  "name": "Zenith City: 2121",
+  "description": "An immersive futuristic cyberpunk megacity experience featuring cinematic visuals, holographic guides, and realistic atmospheric effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
